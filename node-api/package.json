@@ -1,0 +1,15 @@
+{
+  "name": "appverse-node-api",
+  "version": "1.0.0",
+  "description": "AppVerse Node.js Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.0",
+    "dotenv": "^16.5.0"
+  }
+}
